@@ -29,9 +29,11 @@ int main() {
       
       printf("Digite a area km2 (use apenas numeros)");
       scanf("%f",area_km2);
+      
       // O Codigo so vai ate aqui
-      // essa a parte abaixo nao aprece na execução
+      // essa a parte abaixo nao aparece na execução
       // Não sei como fazer aparecer 
+      
       printf("Digite o numero de pontos turisticos");
       scanf("%d",&o_numero_de_pontos_turisticos);
       
